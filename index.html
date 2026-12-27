@@ -15,7 +15,7 @@
   <div style="width:min(300px,70vw);height:2px;background:var(--line);border-radius:2px;overflow:hidden"><div id="ldb" style="height:100%;width:0;background:var(--acc);transition:width .5s"></div></div>
   <div id="ldm" role="status" style="font-size:.8rem;color:var(--muted);min-height:1.4em">Preparando el viaje…</div>
  </div>
- <div style="position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:100%;text-align:center;font-size:.7rem;color:var(--muted);opacity:.55;letter-spacing:.06em">· Luis Senoff ·<br>Versión 5.6</div>
+ <div style="position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:100%;text-align:center;font-size:.7rem;color:var(--muted);opacity:.55;letter-spacing:.06em">· Luis Senoff ·<br>Versión 5.8</div>
 </div>
 <script src="js/inicio.js?v=8449bb01"></script>
 <div class="app">
@@ -50,6 +50,7 @@
       <div class="cards" id="worldCards"></div>
       <h2>Ambiente</h2>
       <div class="row"><div class="lab">Hora del día</div><div class="seg" data-cfg="tod"><button data-v="amanecer">Amanecer</button><button data-v="dia">Día</button><button data-v="atardecer">Atardecer</button><button data-v="noche">Noche</button></div></div>
+      <label class="sw-row"><span>El día avanza solo<small>Durante el viaje van pasando las horas, desde la elegida: un día entero en 8 minutos. En los mundos con cielo: Sáenz Peña, Monte chaqueño, Selva, Desierto, Ciudad y Sobre las nubes.</small></span><input type="checkbox" class="sw" data-cfg="diaAvanza"></label>
       <div class="row"><div class="lab">Clima</div><div class="seg" data-cfg="weather"><button data-v="ninguno">Despejado</button><button data-v="lluvia">Lluvia</button><button data-v="niebla">Niebla</button><button data-v="nieve">Nieve</button></div></div>
       <label class="sw-row"><span>Panaderos en el aire<small>Semillas sueltas y algún panadero entero que lleva el viento. En los demás mundos, lo propio de cada uno: estrellas, burbujas, nieve, polvo de luz.</small></span><input type="checkbox" class="sw" data-cfg="particles"></label>
       <div class="row"><div class="lab">Cantidad de panaderos <output data-out="partAmt"></output></div><input type="range" data-cfg="partAmt" min="1" max="3" step="0.1"></div>
@@ -168,7 +169,7 @@
       <div class="store" id="store">Revisando el almacenamiento…</div>
     </section>
   </div>
-  <footer class="sig"><span class="sigtxt">· Luis Senoff ·<span style="display:block;margin-top:2px">Versión 5.6</span></span><a id="helpLink" role="button" tabindex="0">Ayuda</a></footer>
+  <footer class="sig"><span class="sigtxt">· Luis Senoff ·<span style="display:block;margin-top:2px">Versión 5.8</span></span><a id="helpLink" role="button" tabindex="0">Ayuda</a></footer>
 </aside>
 
 <main class="stage" id="stage">
@@ -207,6 +208,6 @@
 <audio id="audA" preload="auto"></audio><audio id="audB" preload="auto"></audio>
 <script src="js/three.min.js?v=10afce98"></script>
 <script src="js/recursos.js?v=8e81d7bd"></script>
-<script src="js/viaje3d.js?v=808cded0"></script>
+<script src="js/viaje3d.js?v=eff4eda0"></script>
 </body>
 </html>
